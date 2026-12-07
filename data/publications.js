@@ -13,7 +13,7 @@ window.EPIC_PUBS = [
     n: 20, year: 2026, journal: "Advanced Energy Materials", featured: true,
     title: "Engineering Energy-Storage Interfaces With Atomic and Molecular Layer Deposition: From Surface Chemistry to Process Design",
     authors: "Kyobin Park*, Jeffrey W. Elam*",
-    vol: "", pages: "e71803",
+    vol: "16", pages: "e71803",
     url: "https://doi.org/10.1002/aenm.71803",
     img: "p20.jpg", tags: ["ALD", "MLD", "Interface"]
   },

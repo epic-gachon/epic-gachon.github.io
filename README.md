@@ -2,7 +2,7 @@
 
 가천대학교 화공생명배터리공학부 EPIC Lab (Prof. Kyobin Park) 홈페이지. 정적 HTML/CSS/JS 사이트이며 GitHub Pages로 배포됩니다.
 
-- 주소: https://epic-gachon.github.io
+- 주소: https://epic.gachon.ac.kr
 
 ## 구조
 

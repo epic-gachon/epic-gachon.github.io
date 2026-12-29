@@ -131,7 +131,7 @@
     const close = () => {
       if (!lb.classList.contains("open")) return;
       lb.classList.remove("in");
-      setTimeout(() => { lb.classList.remove("open"); document.body.style.overflow = ""; img.src = ""; lastFocus && lastFocus.focus && lastFocus.focus(); }, 260);
+      setTimeout(() => { lb.classList.remove("open"); document.body.style.overflow = ""; img.removeAttribute("src"); lastFocus && lastFocus.focus && lastFocus.focus(); }, 260);
     };
     document.addEventListener("click", (e) => {
       const t = e.target.closest("[data-lightbox]");
